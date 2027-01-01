@@ -4,20 +4,20 @@ version = "0.1.0"
 description = "Secure, policy-enforced execution boundary between AI agents and MCP tools"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "fastapi>=0.115",
-    "uvicorn[standard]>=0.54.0",
-    "pydantic>=2.9",
-    "pydantic-settings>=2.6",
-    "pymongo>=4.10",
-    "redis>=5.2",
-    "mcp>=1.9",
+    "fastapi>=0.170.3",
+    "uvicorn[standard]>=0.58.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pymongo>=4.20.3",
+    "redis>=8.2.1",
+    "mcp>=2.4.1",
     "jsonschema>=4.23",
     "argon2-cffi>=23.1",
-    "cryptography>=43",
+    "cryptography>=51.0.1",
     "structlog>=24.4",
-    "httpx>=0.28",
-    "pyjwt[crypto]>=2.10",
-    "pyyaml>=6.0",
+    "httpx>=0.29.0",
+    "pyjwt[crypto]>=2.15.1",
+    "pyyaml>=6.0.5",
     "ldap3>=2.9.1",
 ]
 
@@ -26,10 +26,10 @@ dev = [
     "pytest>=8.3",
     "pytest-asyncio>=0.24",
     "pymongo-inmemory>=0.5",
-    "fakeredis[lua]>=2.40.0",
-    "ruff>=0.8",
-    "mypy>=1.13",
-    "types-pyyaml>=6.0",
+    "fakeredis[lua]>=2.42.1",
+    "ruff>=0.17.8",
+    "mypy>=2.5.0",
+    "types-pyyaml>=6.0.12.20261229",
 ]
 
 [build-system]
